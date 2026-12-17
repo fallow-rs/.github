@@ -44,7 +44,7 @@ npx fallow guard      # architecture rules that apply before editing
 | [fallow](https://github.com/fallow-rs/fallow) | The CLI, GitHub Action, GitLab template, LSP and MCP servers, and VS Code extension for TypeScript and JavaScript |
 | [cargo-fallow](https://github.com/fallow-rs/cargo-fallow) | Unused dependencies, visibility leaks, duplication, boundaries, complexity, and mutation testing for Rust workspaces |
 | [docs](https://github.com/fallow-rs/docs) | The source of [fallow.tools/docs](https://fallow.tools/docs/) |
-| [fallow-skills](https://github.com/fallow-rs/fallow-skills) | Agent skills and plugins for Claude Code, Codex, Cursor, and other coding agents |
+| [fallow-skills](https://github.com/fallow-rs/fallow-skills) | Agent skills and plugins for Claude Code, Codex, Grok Build (formerly Cursor), and other coding agents |
 | [srcmap](https://github.com/fallow-rs/srcmap) | A source map SDK for Rust tooling (ECMA-426) |
 | [oxc-coverage](https://github.com/fallow-rs/oxc-coverage) | Faster Istanbul-compatible coverage instrumentation on the Oxc AST |
 | [fallow-verdict](https://github.com/fallow-rs/fallow-verdict) | Structured triage for fallow security candidates using Jev |
